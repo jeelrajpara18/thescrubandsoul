@@ -77,7 +77,7 @@ export default function HomePage() {
               segments={[
                 { text: "Hospital Linen Built for" },
                 { text: "Care, Comfort", className: "text-brand-blue" },
-                { text: "& Clinical Precision." },
+                { text: "& Clinical Hygiene." },
               ]}
             />
 
