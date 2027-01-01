@@ -1229,7 +1229,7 @@ export const FAQ_ITEMS = [
   {
     question: "Can I order custom surgical drape dimensions?",
     answer:
-      "Absolutely. Beyond our standard brochure dimensions—such as Table Sheets (42 × 48 in), Abdominal Sheets (50 × 90 in), and Angiography Drapes (60 × 108 in)—we can tailor sizes to your OT protocol.",
+      "Absolutely. Beyond our standard brochure dimensions such as Table Sheets (42 × 48 in), Abdominal Sheets (50 × 90 in), and Angiography Drapes (60 × 108 in), we can tailor sizes to your OT protocol.",
   },
   {
     question: "How do I request pricing for my hospital or clinic?",

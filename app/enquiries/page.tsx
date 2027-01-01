@@ -45,7 +45,7 @@ export default function EnquiriesPage() {
           <FadeIn immediate y={14} delay={0.3}>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
               Share your department requirements, sizes, preferred colours, or
-              estimated quantities — we supply hospitals, clinics, nursing homes,
+              estimated quantities we supply hospitals, clinics, nursing homes,
               and diagnostic centres with tailored pricing.
             </p>
           </FadeIn>

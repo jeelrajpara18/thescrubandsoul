@@ -171,7 +171,7 @@ export function EnquiryForm() {
         className="font-sans text-2xl font-bold text-foreground"
       />
       <p className="mt-1.5 text-sm text-muted">
-        Tell us what your hospital or clinic needs — fields marked with{" "}
+        Tell us what your hospital or clinic needs fields marked with{" "}
         <span className="text-red-600">*</span> are required.
       </p>
 

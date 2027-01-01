@@ -163,7 +163,7 @@ export default function AboutPage() {
               <span className="font-semibold text-foreground tabular-nums">
                 {PRODUCT_GROUPS.length} dedicated products
               </span>{" "}
-              — giving procurement teams a single, responsive partner for both
+              giving procurement teams a single, responsive partner for both
               reusable cotton linens and single-use disposable essentials.
             </p>
 
