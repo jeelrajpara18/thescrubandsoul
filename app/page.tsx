@@ -36,7 +36,7 @@ const QUALITY_PILLARS = [
     icon: RulerIcon,
     title: "Exact Standard & Custom Sizes",
     description:
-      "Precision dimensions across surgical drapes, bedsheets, and cubicle curtains — tailored whenever your department needs a custom fit.",
+      "Precision dimensions across surgical drapes, bedsheets, and cubicle curtains tailored whenever your department needs a custom fit.",
   },
   {
     icon: SparklesIcon,
@@ -85,7 +85,7 @@ export default function HomePage() {
               <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
                 From sterile OT gowns and exact-dimension drape sheets to
                 tailored scrub suits, doctor coats, patient gowns, bedsheets,
-                and cubicle curtains —{" "}
+                and cubicle curtains{" "}
                 <strong className="font-semibold text-foreground">
                   {BRAND.name}
                 </strong>{" "}
@@ -231,7 +231,7 @@ export default function HomePage() {
               />
               <p className="mt-3 text-base text-muted">
                 Browse all 9 hospital linen and medical apparel categories
-                featured in The Scrub Soul brochure — ready for standard or
+                featured in The Scrub Soul brochure ready for standard or
                 customized bulk orders.
               </p>
             </div>
@@ -424,7 +424,7 @@ export default function HomePage() {
                   />
                   <p className="mt-3 text-base leading-relaxed text-blue-100">
                     Share your department requirements, preferred colours, or
-                    custom dimensions — our team at Ahmedabad will prepare a
+                    custom dimensions our team at Ahmedabad will prepare a
                     clear bulk quotation.
                   </p>
                 </div>

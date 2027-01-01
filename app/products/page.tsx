@@ -41,7 +41,7 @@ export default function ProductsPage() {
           />
           <FadeIn immediate y={14} delay={0.3}>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
-              Every product line from the {BRAND.name} brochure — select any
+              Every product line from the {BRAND.name} brochure select any
               product to open its page and browse available colour, style, and
               size variants.
             </p>
